@@ -1,69 +1,64 @@
-# Hello, I'm Murali SR 👋
+# Murali SR
+**Oracle APEX Developer · Database-driven web applications · API integrations**
 
-🎓 **M.Tech Integrated Software Engineering** | Vellore Institute of Technology, Vellore
+I build practical, data-driven applications with Oracle APEX, SQL and PL/SQL. My focus is on translating business requirements into reliable, intuitive applications — from database logic and automation to responsive interfaces and integrations.
 
-📍 **Location:** Ambur, India
+## Technical expertise
 
----
+| Area | Technologies |
+| :--- | :--- |
+| Application development | Oracle APEX, Interactive Reports & Grids, Forms, Dynamic Actions |
+| Database & backend | Oracle Database, SQL, PL/SQL, validation, scheduled processes |
+| Frontend | JavaScript, HTML, CSS, jQuery, responsive UI |
+| Integration & reporting | REST APIs, JSON, UTL_HTTP, BI Publisher |
+| Additional experience | Python, Java, MySQL, Streamlit, Power BI, Git |
 
-## About Me
+## Featured work
 
-I am a passionate Data Science enthusiast with a strong foundation in data analysis, SQL database management, and machine learning. I love turning data into actionable insights and helping organizations make data-driven decisions. I am always eager to learn and grow in the field of data science.
+### My Fitness Tracker
+**Personal project · Oracle APEX · In development**
 
----
+A mobile-first fitness tracking application designed to make daily logging simple and accessible. It brings together food, water, weight and workout tracking, with an emphasis on streamlined onboarding, clear feedback and thoughtful user experience.
 
-## 🛠 Skills
+Current focus: improving usability, validation, performance and photo-assisted food logging. Public documentation will be added as the project evolves; private user data and application secrets are not shared.
 
-- **💻 Programming Languages:** Python, Java, HTML, CSS, JavaScript
-- **🔧 Tools & Technologies:** MySQL, Power BI, GitHub
-- **🌐 Languages:** Tamil, English, Telugu
+### Selected academic and learning projects
 
----
+| Project | Focus |
+| :--- | :--- |
+| [YouTube Data Harvesting](https://github.com/MURALIMUKESH19/Youtube-Data-Harvesting) | Data collection, storage and visualization |
+| [Network Anomaly Detection](https://github.com/MURALIMUKESH19/-Network_Anomaly_Detection_Based_On_Domain_Adaptation_For_Network_Security) | Domain adaptation and network security research |
+| [Parkinson’s Disease — Machine Learning Study](https://github.com/MURALIMUKESH19/MURALIMUKESH19-MACHINE_LEARNING_APPROACHES_FOR_ANTICIPATING_PARKINSON-S_DISEASE) | Academic machine learning exploration, not a clinical tool |
 
-## 📈 Projects
+## What I work on
 
-### [🔬 Machine Learning Approaches for Anticipating Parkinson’s Disease](https://github.com/yourusername/parkinsons-disease-prediction)
-Developed models using machine learning to analyze data and identify patterns indicative of Parkinson's disease. This project aims to improve early diagnosis, track disease progression, and personalize treatment plans.
+- Business applications, workflow automation and reporting
+- SQL/PLSQL development, debugging and data validation
+- REST API integration and user-centered application design
 
-### [🔍 Network Anomaly Detection Based on Domain Adaptation](https://github.com/yourusername/network-anomaly-detection)
-Implemented methods to detect unusual patterns or behaviors in network traffic, which may indicate potential security threats, performance issues, or other network problems. This is a crucial aspect of network security and management.
+## Learning & career development
 
-### [📊 YouTube Data Harvesting and Warehousing](https://github.com/yourusername/youtube-data-harvesting)
-Created an application using SQL and Streamlit to collect, store, and visualize YouTube data. This project helps analyze video details, comments, and engagement metrics to provide insights into trends.
+- Preparing for Oracle APEX Cloud Developer Professional certification
+- Deepening expertise in secure, scalable APEX applications and SQL performance
+- Building a public portfolio of reusable, independently developed examples
 
----
+**Education:** M.Tech Integrated Software Engineering — Vellore Institute of Technology (2019–2024).
 
-## 📜 Certifications
+<details>
+<summary>Additional training and earlier experience</summary>
 
-- **📈 Fundamentals of Data Analytics** | NASSCOM
-- **📊 Power BI** | GUVI Geek Networks, IITM Research Park
-- **💻 Introduction to Computer Applications** | VIT Online Learning (VITOL)
+- Fundamentals of Data Analytics — NASSCOM
+- Power BI — GUVI Geek Networks, IITM Research Park
+- Introduction to Computer Applications — VIT Online Learning
+- Data science coursework and academic project experience
+- Cultural Event Organizer, Sangamam (2023); Finance Head, Health Club VIT (2022)
 
----
+</details>
 
-## 🎓 Education
+## Connect
 
-- **🎓 M.Tech Integrated Software Engineering** | Vellore Institute of Technology, Vellore (2019 – 2024)
-- **🏫 Higher Secondary Education** | Bethel Matric Hr Sec School (2017 – 2018)
-- **🏫 Secondary School Leaving Certificate** | Bethel Matric Hr Sec School (2015 – 2016)
-
----
-
-## 📚 Courses
-
-- **🧠 Master Data Science** | GUVI - ZEN Class, IIT-M Advanced Programming Professional (04/2024 – Present)
-
----
-
-## 📬 Get In Touch
-
-- **📧 Email:** [muralimukesh1908@gmail.com](mailto:muralimukesh1908@gmail.com)
-- **🔗 LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/in/yourusername)
-- **🐙 GitHub:** [Your GitHub Profile](https://github.com/yourusername)
+[Email me](mailto:muralimukesh1908@gmail.com) · [Explore my repositories](https://github.com/MURALIMUKESH19?tab=repositories)
 
 ---
 
-## 🎨 Extra-Curricular Activities
-
-- 🎭 Cultural Event Organizer - Sangamam, 2023
-- 💰 Finance Head - Health Club VIT, 2022
+*This portfolio contains personal and academic work. Employer code, internal data, credentials and proprietary materials are not included.*
