@@ -26,7 +26,6 @@ Current focus: improving usability, validation, performance and photo-assisted f
 
 | Project | Focus |
 | :--- | :--- |
-| [YouTube Data Harvesting](https://github.com/MURALIMUKESH19/Youtube-Data-Harvesting) | Data collection, storage and visualization |
 | [Network Anomaly Detection](https://github.com/MURALIMUKESH19/-Network_Anomaly_Detection_Based_On_Domain_Adaptation_For_Network_Security) | Domain adaptation and network security research |
 | [Parkinson’s Disease — Machine Learning Study](https://github.com/MURALIMUKESH19/MURALIMUKESH19-MACHINE_LEARNING_APPROACHES_FOR_ANTICIPATING_PARKINSON-S_DISEASE) | Academic machine learning exploration, not a clinical tool |
 
