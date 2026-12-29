@@ -15,12 +15,12 @@ I build practical, data-driven applications with Oracle APEX, SQL and PL/SQL. My
 
 ## Featured work
 
-### My Fitness Tracker
+### [My Fitness Tracker](https://github.com/MURALIMUKESH19/my-fitness-tracker)
 **Personal project · Oracle APEX · In development**
 
 A mobile-first fitness tracking application designed to make daily logging simple and accessible. It brings together food, water, weight and workout tracking, with an emphasis on streamlined onboarding, clear feedback and thoughtful user experience.
 
-Current focus: improving usability, validation, performance and photo-assisted food logging. Public documentation will be added as the project evolves; private user data and application secrets are not shared.
+Current focus: improving usability, validation, performance and photo-assisted food logging. [Read the project case study and development roadmap](https://github.com/MURALIMUKESH19/my-fitness-tracker). Private user data and application secrets are not shared.
 
 ### Selected academic and learning projects
 
@@ -61,4 +61,4 @@ Current focus: improving usability, validation, performance and photo-assisted f
 
 ---
 
-*This portfolio contains personal and academic work. Employer code, internal data, credentials and proprietary materials are not included.*
+*This portfolio is intended for personal and academic work. Employer code, internal data, credentials and proprietary materials are not part of my public project documentation.*
